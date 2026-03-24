@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Namtip - รับเขียนงานเริ่มต้น 69.-</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+/* แก้ไขโทนสีเป็น ชมพู-เขียว ตามบรีฟ */
+--bg: #F0FFF4; /* เขียวอ่อนมาก */
+--main: #F6A5C9; /* ชมพูหลัก */
+--dark: #E889B5; /* ชมพูเข้ม */
+--accent: #98D8AA; /* เขียวพาสเทล */
+--white: #FFFFFF;
+--glow: rgba(246, 165, 201, 0.4);
+}
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Mitr', sans-serif;}
+body {
+background: var(--bg);
+display: flex;
+justify-content: center;
+}
+.container {
+max-width: 500px;
+width: 100%;
+padding: 20px 15px 40px;
+}
+.section {
+background: var(--white);
+border-radius: 20px;
+padding: 25px 20px;
+margin-bottom: 20px;
+box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+border: 2px solid var(--main);
+}
+h1, h2, h3 {color: var(--dark); margin-bottom: 15px;}
+.center {text-align: center;}
+
+/* ส่วนสำคัญที่ต้องคงไว้: Logo & Header */
+.logo {
+width: 150px; height: 150px;
+border-radius: 50%;
+overflow: hidden;
+margin: 0 auto 20px;
+box-shadow: 0 6px 20px var(--glow);
+border: 4px solid var(--white);
+}
+.logo img {width: 100%; height: 100%; object-fit: cover;}
+
+/* ส่วนสำคัญที่ต้องคงไว้: Badges */
+.badges {
+display: flex;
+justify-content: center;
+gap: 10px;
+margin-bottom: 20px;
+}
+.badge-item {
+width: 40px; height: 40px;
+background: var(--accent);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 18px;
+color: white;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ส่วนสำคัญที่ต้องคงไว้: Status Bar */
+.status-bar {
+background: #fdfdfd;
+border-radius: 15px;
+padding: 15px;
+margin-bottom: 20px;
+border: 1px solid #eee;
+}
+.status-title {
+display: flex;
+justify-content: space-between;
+font-size: 14px;
+margin-bottom: 8px;
+color: #666;
+}
+.progress-bg {
+background: #eee;
+height: 10px;
+border-radius: 5px;
+overflow: hidden;
+}
+.progress-fill {
+background: linear-gradient(90deg, var(--main), var(--accent));
+width: 65%; /* สมมติคิวงาน */
+height: 100%;
+border-radius: 5px;
+animation: pulse 2s infinite;
+}
+
+/* ส่วนสำคัญที่ต้องคงไว้: ปุ่มเส้นประ */
+.btn-dashed {
+display: block;
+width: 100%;
+padding: 15px;
+border: 2px dashed var(--main);
+border-radius: 15px;
+text-decoration: none;
+color: var(--dark);
+text-align: center;
+font-weight: 500;
+margin-top: 15px;
+transition: 0.3s;
+}
+.btn-dashed:hover {
+background: var(--bg);
+}
+
+/* รายการสินค้า */
+.item-list {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.price-tag {
+display: flex;
+justify-content: space-between;
+padding: 10px;
+background: #FFF5F9;
+border-radius: 10px;
+border-left: 4px solid var(--accent);
+}
+
+@keyframes pulse {
+0% { opacity: 1; }
+50% { opacity: 0.7; }
+100% { opacity: 1; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="section center">
+        <div class="logo">
+            <img src="https://via.placeholder.com/150" alt="Namtip Logo">
+        </div>
+        <h1>NAMTIP</h1>
+        <p>ร้านน้ำรับเขียนงาน เริ่มต้น 69.-</p>
+        
+        <div class="badges" style="margin-top:15px;">
+            <div class="badge-item">✨</div>
+            <div class="badge-item">💖</div>
+            <div class="badge-item">🌿</div>
+        </div>
+    </div>
+
+    <div class="status-bar">
+        <div class="status-title">
+            <span>สถานะคิวงานวันนี้</span>
+            <span>6/10 คิว</span>
+        </div>
+        <div class="progress-bg">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>🎨 งานที่รับทำ</h3>
+        <div class="item-list">
+            <div class="price-tag">
+                <span>ป้ายแนวท้องฟ้า</span>
+                <strong>เริ่มต้น 586.-</strong>
+            </div>
+            <div class="price-tag">
+                <span>ป้ายแนวน่ารัก</span>
+                <strong>เริ่มต้น 630.-</strong>
+            </div>
+            <div class="price-tag">
+                <span>ป้ายเรทต่างๆ</span>
+                <strong>เริ่มต้น 69.-</strong>
+            </div>
+        </div>
+        
+        <a href="https://www.youtube.com/watch?v=JYH00u0gK-0&list=RDJYH00u0gK-0&start_radio=1" target="_blank" class="btn-dashed">
+            🎞️ ดูตัวอย่างงาน (คลิก)
+        </a>
+        <a href="https://x.com/i/status/2036013838076948739" target="_blank" class="btn-dashed">
+            🧸 เลือก Blog / ตูน (คลิก)
+        </a>
+    </div>
+
+    <div class="section">
+        <h3>📝 เงื่อนไขการสั่งงาน</h3>
+        <ul style="list-style: none; font-size: 14px; color: #555;">
+            <li style="margin-bottom: 8px;">⏳ รองาน 5-10 ชั่วโมง (ตามคิว)</li>
+            <li style="margin-bottom: 8px;">🚀 งานเร่ง : *2 ของราคาปกติ</li>
+        </ul>
+        <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+        <h3>📌 ขั้นตอนการสั่ง</h3>
+        <ol style="padding-left: 20px; font-size: 14px; color: #555; line-height: 1.6;">
+            <li>ดูตัวอย่างงาน / บล็อกไฟล์รูปภาพ</li>
+            <li>แจ้งป้ายที่สนใจ / โทนสี / รายละเอียดบรีฟ</li>
+            <li>ส่งข้อความตามที่บรีฟ</li>
+            <li><b>โอนเงินหลังบรีฟ</b> (เริ่มงานตามคิวหลังโอน)</li>
+            <li>รอรับงานภายในเวลาที่กำหนด</li>
+        </ol>
+    </div>
+
+    <div class="section center">
+        <h3>📱 ช่องทางการติดต่อ</h3>
+        <a href="https://www.facebook.com/nnamtip/?locale=th_TH" target="_blank" style="display: inline-block; padding: 10px 20px; background: #1877F2; color: white; border-radius: 50px; text-decoration: none; margin-top: 10px;">
+            FACEBOOK : Namtip
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
